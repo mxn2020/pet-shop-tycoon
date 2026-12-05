@@ -30,7 +30,7 @@ export function repPanel(level: number, done: () => void): HTMLElement {
 /** A Golden or Dragonling hatch celebration. */
 export function rarePanel(spId: string, v: number, done: () => void): HTMLElement {
   const name = `${v === 2 ? CFG.game.variantNames[2] + " " : ""}${species(spId).name}`;
-  return panel(t("rareHatch"), [el("div", "stack center", ""), petIcon(spId, v, 120), el("p", "lead", t("rareText", { name })), btn(t("nice"), done, "btn primary big")]);
+  return panel(t("rareHatch"), [petIcon(spId, v, 120), el("p", "lead", t("rareText", { name })), btn(t("nice"), done, "btn primary big")]);
 }
 
 /** An egg: who is inside the shell, the time left, and the Egg Warmer (gems) to hatch it now. */

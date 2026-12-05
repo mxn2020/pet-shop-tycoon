@@ -1,4 +1,4 @@
-import { species } from "../core/config";
+import { CFG, sec, species } from "../core/config";
 import { clock } from "../core/format";
 import { isMatch } from "../sim/economy";
 import type { Ev, State } from "../sim/types";
@@ -87,7 +87,7 @@ export class Scene {
       if (i >= w.denCount) { ctx.fillStyle = "rgba(74,47,27,0.4)"; ctx.beginPath(); ctx.roundRect(r.x, r.y, r.w, r.h, 16); ctx.fill(); this.lock(ctx, center(r).x, center(r).y); return; }
       const d = s.dens[i]!;
       [d.a, d.b].forEach((id, j) => { const p = s.pets.find((q) => q.id === id); if (p) drawPet(ctx, species(p.sp), true, p.v, r.x + r.w * (j ? 0.72 : 0.28), r.y + r.h - 22, r.w * 0.8, t + j, d.b >= 0 ? 1 : 0); });
-      if (d.a >= 0 && d.b >= 0) { ctx.fillStyle = "rgba(74,47,27,0.25)"; ctx.fillRect(r.x + 8, r.y + r.h - 14, r.w - 16, 7); ctx.fillStyle = "#FF7EB6"; ctx.fillRect(r.x + 8, r.y + r.h - 14, (r.w - 16) * (1 - d.t / 60), 7); }
+      if (d.a >= 0 && d.b >= 0) { ctx.fillStyle = "rgba(74,47,27,0.25)"; ctx.fillRect(r.x + 8, r.y + r.h - 14, r.w - 16, 7); ctx.fillStyle = "#FF7EB6"; ctx.fillRect(r.x + 8, r.y + r.h - 14, (r.w - 16) * (1 - d.t / sec(CFG.game.breedSec)), 7); }
       if (d.out) drawEgg(ctx, species(d.out.sp), d.out.v, r.x + r.w / 2, r.y + r.h - 10, 44, t, 1);
     });
     L.hatch.forEach((r, i) => { if (i >= w.hatchCount) { ctx.fillStyle = "rgba(74,47,27,0.4)"; ctx.beginPath(); ctx.roundRect(r.x, r.y, r.w, r.h, 16); ctx.fill(); this.lock(ctx, center(r).x, center(r).y); } });
