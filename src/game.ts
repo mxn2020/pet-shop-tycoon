@@ -57,7 +57,7 @@ export class Game {
     this.pause.onChange((p) => this.audio.hold(p));
     this.ads.events.on("ad:start", () => this.pause.hold("ad")); this.ads.events.on("ad:end", () => this.pause.release("ad"));
     addEventListener("resize", () => this.resize());
-    document.addEventListener("visibilitychange", () => this.visibility());
+    this.platform.onPause((paused) => this.visibility(paused));
     addEventListener("pagehide", () => this.persist());
     document.addEventListener("pointerdown", () => { this.audio.unlock(); this.audio.music.play("map"); });
     new ResizeObserver(() => this.resize()).observe(this.board);
@@ -92,8 +92,8 @@ export class Game {
   private resetAll(): void { this.save.reset(); location.reload(); }
   private persist(): void { this.save.save(); this.dirty = false; this.lastSave = performance.now(); }
 
-  private visibility(): void {
-    if (document.hidden) { this.persist(); this.audio.hold(true); this.pause.hold("hidden"); return; }
+  private visibility(hidden: boolean): void {
+    if (hidden) { this.persist(); this.audio.hold(true); this.pause.hold("hidden"); return; }
     this.pause.release("hidden"); this.audio.hold(this.pause.paused);
     const d = this.save.data, away = returnFromAway(this.world, d.savedAtMs, Date.now());
     this.newDay(Date.now());

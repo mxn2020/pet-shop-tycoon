@@ -8,6 +8,7 @@
     "dev": "vite --host",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview --host",
+    "build:cg": "tsc --noEmit && BUILD_TARGET=cg vite build",
     "sim-report": "tsx tools/sim-report.ts",
     "check": "tsx tools/check.ts",
     "size-report": "node tools/size-report.mjs"
