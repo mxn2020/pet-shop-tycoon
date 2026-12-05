@@ -1,0 +1,23 @@
+{
+  "list": [
+    {"id": "sell", "need": 10},
+    {"id": "hatch", "need": 5},
+    {"id": "breed", "need": 3},
+    {"id": "spotted", "need": 1},
+    {"id": "earn", "need": 1},
+    {"id": "upgrade", "need": 1},
+    {"id": "decor", "need": 1},
+    {"id": "clean", "need": 5},
+    {"id": "kinds", "need": 3},
+    {"id": "index", "need": 1}
+  ],
+  "streak": [
+    {"day": 1, "minutes": 10, "gems": 0, "pet": false},
+    {"day": 2, "minutes": 0, "gems": 2, "pet": false},
+    {"day": 3, "minutes": 20, "gems": 0, "pet": false},
+    {"day": 4, "minutes": 0, "gems": 3, "pet": false},
+    {"day": 5, "minutes": 40, "gems": 0, "pet": false},
+    {"day": 6, "minutes": 0, "gems": 5, "pet": false},
+    {"day": 7, "minutes": 0, "gems": 10, "pet": true}
+  ]
+}

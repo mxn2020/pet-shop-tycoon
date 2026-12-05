@@ -1,0 +1,17 @@
+{
+  "firstArrival": 5,
+  "intervals": [12, 10, 8.5, 7, 6, 5],
+  "queueMax": 3,
+  "patience": 40,
+  "patiencePerTier": 0.1,
+  "vipPatience": 60,
+  "vipPay": 3,
+  "variantRequest": 0.1,
+  "variantPay": 0.5,
+  "spottedRequest": 0.8,
+  "tipChance": 0.15,
+  "tipPay": 0.2,
+  "assistantGaps": [0, 5, 3.5, 2.5, 1.5],
+  "tutorialSpecies": "hamster",
+  "walkPortion": 0.2
+}

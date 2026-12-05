@@ -1,0 +1,13 @@
+{
+  "sell": [520, 660, 880],
+  "sellTiers": [80, 250],
+  "breed": 520,
+  "hatch": 740,
+  "buy": 480,
+  "error": 180,
+  "music": 220,
+  "musicEvery": 1400,
+  "gain": 0.05,
+  "musicGain": 0.03,
+  "blip": 0.08
+}

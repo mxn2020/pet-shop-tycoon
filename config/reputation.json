@@ -1,0 +1,6 @@
+{
+  "thresholds": [0, 15, 40, 90, 180, 330, 560, 900, 1400, 2100],
+  "gems": 3,
+  "coinsPerLevel": 100,
+  "topDecorRep": 3
+}

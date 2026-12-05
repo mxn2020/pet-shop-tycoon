@@ -1,0 +1,12 @@
+{
+  "moodMiddle": 0.03,
+  "moodTop": 0.06,
+  "spots": [
+    {"id": "wallpaper", "middle": 200, "top": 800},
+    {"id": "floor", "middle": 300, "top": 1200},
+    {"id": "lighting", "middle": 400, "top": 2000},
+    {"id": "plants", "middle": 250, "top": 1000},
+    {"id": "counter", "middle": 500, "top": 2500},
+    {"id": "banner", "middle": 150, "top": 900}
+  ]
+}

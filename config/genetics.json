@@ -1,0 +1,21 @@
+{
+  "spottedBase": 0.12,
+  "goldenBase": 0.012,
+  "spottedPerParent": 0.2,
+  "goldenPerParent": 0.04,
+  "spottedCap": 0.6,
+  "goldenCap": 0.25,
+  "parentEach": 0.45,
+  "tierGap": 1,
+  "dragonChance": 0.03,
+  "dragonCharmMul": 3,
+  "charmSeconds": 600,
+  "denSeconds": 1,
+  "dragonRep": 10,
+  "dragonA": "axolotl",
+  "dragonB": "fox",
+  "dragonId": "dragonling",
+  "variantMul": {"normal": 1, "spotted": 2, "golden": 5},
+  "pairSame": 100,
+  "pairCross": 10
+}

@@ -1,0 +1,16 @@
+{
+  "enabled": false,
+  "repMin": 3,
+  "minGap": 180,
+  "breaks": [
+    {"id": "break_after_welcome_back"},
+    {"id": "break_after_rep_level_up"},
+    {"id": "break_after_rare_hatch"}
+  ],
+  "rewarded": [
+    {"id": "rw_double_sales", "cooldown": 600, "perHour": 6},
+    {"id": "rw_offline_double", "cooldown": 0, "perHour": 0},
+    {"id": "rw_instant_hatch", "cooldown": 300, "perHour": 0},
+    {"id": "rw_vip_customer", "cooldown": 480, "perHour": 4}
+  ]
+}

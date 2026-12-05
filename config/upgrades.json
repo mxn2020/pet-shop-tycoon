@@ -1,0 +1,13 @@
+{
+  "quickCut": 0.08,
+  "marketingBonus": 0.08,
+  "list": [
+    {"id": "habitat", "max": 8, "cost": 100, "growth": 1.6, "costs": []},
+    {"id": "den", "max": 2, "cost": 0, "growth": 1, "costs": [600, 3500]},
+    {"id": "hatchery", "max": 2, "cost": 0, "growth": 1, "costs": [300, 2000]},
+    {"id": "counter", "max": 5, "cost": 150, "growth": 2.3, "costs": []},
+    {"id": "assistant", "max": 4, "cost": 0, "growth": 1, "costs": [400, 1500, 6000, 20000]},
+    {"id": "quick", "max": 5, "cost": 250, "growth": 2.2, "costs": []},
+    {"id": "marketing", "max": 5, "cost": 300, "growth": 2.4, "costs": []}
+  ]
+}
