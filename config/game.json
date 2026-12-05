@@ -1,0 +1,69 @@
+{
+  "tickHz": 10,
+  "start": {
+    "coins": 60,
+    "gems": 0,
+    "habitats": 4,
+    "dens": 1,
+    "hatchery": 1,
+    "pets": [
+      {
+        "sp": "hamster",
+        "n": 3
+      }
+    ]
+  },
+  "queue": 3,
+  "breedSec": 6,
+  "firstCustomerSec": 5,
+  "patienceSec": 40,
+  "patiencePerMoodTier": 0.1,
+  "vipPatienceSec": 60,
+  "vipMult": 3,
+  "variantMult": [
+    1,
+    2,
+    5
+  ],
+  "variantNames": [
+    "Normal",
+    "Spotted",
+    "Golden"
+  ],
+  "variantRequestChance": 0.1,
+  "requestVariantBonus": 0.5,
+  "tipChance": 0.15,
+  "tipBonus": 0.2,
+  "market": {
+    "mult": 2,
+    "cooldownSec": 10
+  },
+  "offline": {
+    "minAwaySec": 60,
+    "capSec": 7200,
+    "eff": 0.5,
+    "effNoAssistant": 0.25,
+    "growthCapSec": 86400
+  },
+  "ips": {
+    "bucketSec": 10,
+    "buckets": 30,
+    "minIps": 0.4
+  },
+  "gems": {
+    "golden": 1,
+    "eggWarmer": 5,
+    "vip": 8,
+    "charm": 10,
+    "instantAll": 5
+  },
+  "charmSec": 600,
+  "doubleSalesSec": 300,
+  "index": {
+    "coinsPerSpecies": 25,
+    "speciesGems": 5
+  },
+  "autosaveSec": 10,
+  "lastAdultConfirm": true,
+  "maxUiSpeed": 1
+}

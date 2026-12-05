@@ -1,0 +1,1 @@
+{ "days": [{ "min": 10, "gems": 2 }, { "min": 20, "gems": 3 }, { "min": 40, "gems": 5 }, { "min": 40, "gems": 5 }, { "min": 60, "gems": 5 }, { "min": 80, "gems": 5 }, { "min": 0, "gems": 10, "pet": "bunny" }], "graceDays": 1 }

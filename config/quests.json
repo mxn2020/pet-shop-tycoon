@@ -1,0 +1,12 @@
+{ "perDay": 3, "incomeMinutes": 10, "rewardMinutes": 5, "quests": [
+  { "id": "sell10", "text": "Sell 10 pets", "kind": "sell", "goal": 10, "gems": 2 },
+  { "id": "hatch5", "text": "Hatch 5 eggs", "kind": "hatch", "goal": 5, "gems": 2 },
+  { "id": "breed3", "text": "Breed 3 pairs", "kind": "breed", "goal": 3, "gems": 2 },
+  { "id": "spotted1", "text": "Sell a Spotted pet", "kind": "spotted", "goal": 1, "gems": 4 },
+  { "id": "earn", "text": "Earn 10 minutes of income", "kind": "earn", "goal": 1, "gems": 3 },
+  { "id": "upgrade1", "text": "Buy one upgrade", "kind": "upgrade", "goal": 1, "gems": 2 },
+  { "id": "decor1", "text": "Decorate one spot", "kind": "decor", "goal": 1, "gems": 3 },
+  { "id": "noMiss5", "text": "Serve 5 customers in a row", "kind": "streak", "goal": 5, "gems": 3 },
+  { "id": "species3", "text": "Sell 3 different species", "kind": "species", "goal": 3, "gems": 3 },
+  { "id": "index1", "text": "Find a new Index entry", "kind": "index", "goal": 1, "gems": 5 }
+] }

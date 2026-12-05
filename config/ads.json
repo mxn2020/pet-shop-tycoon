@@ -1,0 +1,14 @@
+{
+  "safetyTimeoutSec": 10,
+  "breaks": [
+    { "id": "break_after_welcome_back", "minIntervalSec": 180, "everyRuns": 1, "minRunSec": 0, "why": "The Welcome Back popup was collected and closed." },
+    { "id": "break_after_rep_level_up", "minIntervalSec": 180, "everyRuns": 1, "minRunSec": 0, "minRep": 3, "why": "The reputation level-up popup was closed." },
+    { "id": "break_after_rare_hatch", "minIntervalSec": 180, "everyRuns": 1, "minRunSec": 0, "why": "A Golden or Dragonling hatch celebration was closed." }
+  ],
+  "rewarded": [
+    { "id": "rw_double_sales", "reward": "doubleSales", "altKind": "incomeMinutes", "altMinutes": 10, "minSold": 20, "cooldownSec": 600, "perHour": 6 },
+    { "id": "rw_offline_double", "reward": "offlineDouble", "altKind": "pctOfAmount", "altPct": 0.25, "cooldownSec": 0, "perHour": 12 },
+    { "id": "rw_instant_hatch", "reward": "instantAll", "altKind": "gems", "alt": 5, "cooldownSec": 300, "perHour": 12 },
+    { "id": "rw_vip_customer", "reward": "vip", "altKind": "gems", "alt": 8, "minSold": 20, "cooldownSec": 480, "perHour": 4 }
+  ]
+}

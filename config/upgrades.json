@@ -1,0 +1,9 @@
+{ "upgrades": [
+  { "id": "habitat", "name": "Habitat Slots", "note": "+1 habitat slot", "levels": 8, "base": 70, "growth": 1.6 },
+  { "id": "den", "name": "Breeding Den", "note": "An extra breeding den", "levels": 2, "costs": [450, 2800] },
+  { "id": "hatchery", "name": "Hatchery Slots", "note": "An extra hatchery slot", "levels": 2, "costs": [200, 1400] },
+  { "id": "counter", "name": "Counter Speed", "note": "Customers arrive sooner", "levels": 5, "base": 100, "growth": 2.0 },
+  { "id": "assistant", "name": "Assistant", "note": "Sells matching pets for you", "levels": 4, "costs": [300, 1200, 5000, 16000], "every": [5, 3.5, 2.5, 1.5] },
+  { "id": "quick", "name": "Quick Hatch", "note": "-8% hatch and grow time", "levels": 5, "base": 180, "growth": 2.0, "pct": 0.08 },
+  { "id": "marketing", "name": "Marketing Sign", "note": "+8% sale price", "levels": 5, "base": 220, "growth": 2.2, "pct": 0.08 }
+], "habitatBase": 4 }

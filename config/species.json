@@ -1,0 +1,12 @@
+{ "species": [
+  {"id":"hamster","name":"Hamster","price":20,"hatch":9,"grow":12,"cooldown":18,"unlock":1,"body":"#E8B77A","belly":"#FFF0D6","kind":"round"},
+  {"id":"bunny","name":"Bunny","price":35,"hatch":12,"grow":15,"cooldown":24,"unlock":1,"body":"#F4EFEF","belly":"#FFFFFF","kind":"long"},
+  {"id":"kitten","name":"Kitten","price":60,"hatch":15,"grow":18,"cooldown":30,"unlock":2,"body":"#F0A25A","belly":"#FFE2C2","kind":"cat"},
+  {"id":"puppy","name":"Puppy","price":90,"hatch":18,"grow":24,"cooldown":36,"unlock":3,"body":"#C9955B","belly":"#F3DDBA","kind":"floppy"},
+  {"id":"parrot","name":"Parrot","price":140,"hatch":24,"grow":27,"cooldown":42,"unlock":4,"body":"#55C26A","belly":"#C8F0B8","kind":"beak"},
+  {"id":"turtle","name":"Turtle","price":200,"hatch":30,"grow":36,"cooldown":48,"unlock":5,"body":"#7DBF6B","belly":"#E6F2B8","kind":"shell"},
+  {"id":"hedgehog","name":"Hedgehog","price":300,"hatch":36,"grow":42,"cooldown":54,"unlock":6,"body":"#A5805F","belly":"#F2DFC4","kind":"spiky"},
+  {"id":"fox","name":"Fox Cub","price":450,"hatch":45,"grow":48,"cooldown":60,"unlock":7,"body":"#F08A3C","belly":"#FFF3E0","kind":"fox"},
+  {"id":"axolotl","name":"Axolotl","price":700,"hatch":54,"grow":60,"cooldown":72,"unlock":8,"body":"#FFA6C9","belly":"#FFE0EE","kind":"gills"},
+  {"id":"dragonling","name":"Dragonling","price":1500,"hatch":72,"grow":90,"cooldown":108,"unlock":10,"body":"#8E6BDB","belly":"#E3D4FF","kind":"wings","mutationOnly":true}
+] }

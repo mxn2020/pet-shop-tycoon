@@ -1,0 +1,6 @@
+{
+  "name": "petshop-geenius-fun",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./dist" },
+  "routes": [{ "pattern": "petshop.geenius.fun", "custom_domain": true }]
+}

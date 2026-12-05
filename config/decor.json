@@ -1,0 +1,8 @@
+{ "moodMid": 0.03, "moodTop": 0.06, "spots": [
+  { "id": "wallpaper", "name": "Wallpaper", "looks": [{ "name": "Cream", "cost": 0, "minRep": 1, "c": "#FFF3D6" }, { "name": "Sky Blue", "cost": 200, "minRep": 2, "c": "#BFE6FF" }, { "name": "Stripes", "cost": 800, "minRep": 4, "c": "#FFD9E0" }] },
+  { "id": "floor", "name": "Floor", "looks": [{ "name": "Wood", "cost": 0, "minRep": 1, "c": "#C48A55" }, { "name": "Tiles", "cost": 300, "minRep": 2, "c": "#9ADFC4" }, { "name": "Carpet", "cost": 1200, "minRep": 5, "c": "#FF8F7A" }] },
+  { "id": "lighting", "name": "Lighting", "looks": [{ "name": "Bulb", "cost": 0, "minRep": 1, "c": "#FFE9A8" }, { "name": "Lantern", "cost": 400, "minRep": 3, "c": "#FFD54A" }, { "name": "Chandelier", "cost": 2000, "minRep": 6, "c": "#FFF3B0" }] },
+  { "id": "plants", "name": "Plants", "looks": [{ "name": "None", "cost": 0, "minRep": 1, "c": "#00000000" }, { "name": "Ferns", "cost": 250, "minRep": 2, "c": "#6CC26A" }, { "name": "Jungle Corner", "cost": 1000, "minRep": 4, "c": "#2E9E5B" }] },
+  { "id": "counter", "name": "Counter", "looks": [{ "name": "Plain", "cost": 0, "minRep": 1, "c": "#B77A45" }, { "name": "Candy Counter", "cost": 500, "minRep": 3, "c": "#FF9EBB" }, { "name": "Gold Counter", "cost": 2500, "minRep": 7, "c": "#FFC933" }] },
+  { "id": "banner", "name": "Banner", "looks": [{ "name": "None", "cost": 0, "minRep": 1, "c": "#00000000" }, { "name": "Bunting", "cost": 150, "minRep": 2, "c": "#FF8F7A" }, { "name": "Neon Sign", "cost": 900, "minRep": 5, "c": "#B36BFF" }] }
+] }

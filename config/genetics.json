@@ -1,0 +1,7 @@
+{
+  "spottedBase": 0.12, "goldenBase": 0.012,
+  "spottedPerParent": 0.2, "goldenPerParent": 0.04,
+  "spottedCap": 0.6, "goldenCap": 0.25,
+  "keepParent": 0.45, "nextTier": 0.1, "maxTierGap": 1,
+  "dragon": { "chance": 0.03, "charmMult": 3, "minRep": 10, "pairs": [["axolotl", "axolotl"], ["axolotl", "fox"]], "species": "dragonling" }
+}
