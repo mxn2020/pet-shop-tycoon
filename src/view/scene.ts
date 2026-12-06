@@ -110,9 +110,9 @@ export class Scene {
 
   /** The tutorial hand: a bouncing arrow with a short label (at most 8 words), kept inside the shop box. */
   private drawHint(ctx: CanvasRenderingContext2D, h: { x: number; y: number; text: string }, t: number): void {
-    const bob = Math.sin(t * 6) * 6, x = Math.max(70, Math.min(this.L.W - 70, h.x)), y = h.y + bob;
+    const bob = Math.sin(t * 6) * 6, x = Math.max(70, Math.min(this.L.W - 70, h.x)), y = Math.max(h.y + bob, 92); // 92 keeps the label (54 above the tip) clear of the top bar
     ctx.fillStyle = "#FFF6E0"; ctx.strokeStyle = "#4A2F1B"; ctx.lineWidth = 3;
     ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x - 14, y - 22); ctx.lineTo(x - 5, y - 22); ctx.lineTo(x - 5, y - 44); ctx.lineTo(x + 5, y - 44); ctx.lineTo(x + 5, y - 22); ctx.lineTo(x + 14, y - 22); ctx.closePath(); ctx.fill(); ctx.stroke();
-    ctx.font = "800 18px system-ui"; ctx.textAlign = "center"; ctx.lineWidth = 5; ctx.strokeStyle = "rgba(74,47,27,0.95)"; ctx.strokeText(h.text, x, y - 54); ctx.fillStyle = "#FFFFFF"; ctx.fillText(h.text, x, y - 54);
+    ctx.font = "800 18px system-ui"; ctx.textAlign = "center"; const tw = ctx.measureText(h.text).width + 20; ctx.fillStyle = "rgba(255,246,224,0.95)"; ctx.beginPath(); ctx.roundRect(x - tw / 2, y - 78, tw, 30, 15); ctx.fill(); ctx.lineWidth = 2.5; ctx.stroke(); ctx.lineWidth = 5; ctx.strokeStyle = "rgba(74,47,27,0.95)"; ctx.fillStyle = "#4A2F1B"; ctx.fillText(h.text, x, y - 56);
   }
 }

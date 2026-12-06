@@ -44,7 +44,7 @@ export function drawShop(ctx: CanvasRenderingContext2D, L: Layout, s: State, tim
   // the locked Cafe and Spa doors
   for (const [d, name] of [[L.cafe, t("cafe")], [L.spa, t("spa")]] as const) {
     rr(ctx, d, 10, "#B58A5A"); ctx.fillStyle = "rgba(255,255,255,0.18)"; ctx.fillRect(d.x + 6, d.y + 6, d.w - 12, d.h * 0.4);
-    const mid = center(d); ctx.fillStyle = "#FFC933"; ctx.strokeStyle = INK; ctx.lineWidth = 2; ctx.beginPath(); ctx.roundRect(mid.x - 9, mid.y - 2, 18, 15, 3); ctx.fill(); ctx.stroke(); ctx.beginPath(); ctx.arc(mid.x, mid.y - 3, 6, Math.PI, 0); ctx.stroke();
-    ctx.fillStyle = INK; ctx.font = `800 ${L.wide ? 13 : 10}px system-ui`; ctx.textAlign = "center"; ctx.fillText(name, mid.x, L.wide ? d.y + d.h - 22 : d.y + d.h - 6); if (L.wide) { ctx.font = "600 11px system-ui"; ctx.fillText(t("comingSoon"), mid.x, d.y + d.h - 8); }
+    const c0 = center(d), mid = { x: c0.x, y: L.wide ? c0.y : c0.y - 11 }; ctx.fillStyle = "#FFC933"; ctx.strokeStyle = INK; ctx.lineWidth = 2; ctx.beginPath(); ctx.roundRect(mid.x - 9, mid.y - 2, 18, 15, 3); ctx.fill(); ctx.stroke(); ctx.beginPath(); ctx.arc(mid.x, mid.y - 3, 6, Math.PI, 0); ctx.stroke();
+    ctx.fillStyle = INK; ctx.font = `800 ${L.wide ? 13 : 10}px system-ui`; ctx.textAlign = "center"; ctx.fillText(name, c0.x, L.wide ? d.y + d.h - 22 : d.y + d.h - 6); if (L.wide) { ctx.font = "600 11px system-ui"; ctx.fillText(t("comingSoon"), c0.x, d.y + d.h - 8); }
   }
 }
